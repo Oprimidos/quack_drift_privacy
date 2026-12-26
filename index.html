@@ -3,14 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Quack Drift — Privacy Policy / Gizlilik Politikası</title>
+  <title>Quack Drift — Privacy Policy</title>
   <style>
+    * { box-sizing: border-box; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background: #07223f;
       color: #eef7ff;
       margin: 0;
-      padding: 32px 16px;
+      padding: 28px 16px 40px;
       line-height: 1.65;
     }
     .card {
@@ -19,56 +20,316 @@
       background: #0d335d;
       border: 2px solid #2b6cb0;
       border-radius: 18px;
-      padding: 28px 32px;
-      box-shadow: 0 12px 32px rgba(0,0,0,0.35);
+      padding: 24px 30px 30px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
     }
-    h1 { color: #ffd54f; margin-top: 0; }
-    h2 { color: #63e6ff; margin-top: 26px; font-size: 1.2rem; }
-    hr { border: none; border-top: 1px solid rgba(255,255,255,0.18); margin: 32px 0; }
+    .lang-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+    }
+    .lang-btn {
+      appearance: none;
+      background: #082546;
+      color: #cce6ff;
+      border: 1.5px solid #2b6cb0;
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease, transform 0.12s ease;
+    }
+    .lang-btn:hover {
+      background: #13447a;
+      border-color: #63e6ff;
+      color: #ffffff;
+    }
+    .lang-btn.active {
+      background: #ffd54f;
+      color: #07223f;
+      border-color: #ffd54f;
+      box-shadow: 0 3px 10px rgba(255, 213, 79, 0.32);
+    }
+    .lang-btn:focus-visible {
+      outline: 2px solid #63e6ff;
+      outline-offset: 2px;
+    }
+    section[data-lang] {
+      display: none;
+    }
+    section[data-lang].active {
+      display: block;
+    }
+    h1 {
+      color: #ffd54f;
+      margin-top: 0;
+      margin-bottom: 6px;
+      font-size: 1.75rem;
+      line-height: 1.25;
+    }
+    h2 {
+      color: #63e6ff;
+      margin-top: 24px;
+      margin-bottom: 8px;
+      font-size: 1.15rem;
+    }
+    p { margin: 0 0 12px; }
+    ul { margin: 8px 0 12px; padding-left: 22px; }
+    li { margin-bottom: 6px; }
     a { color: #ffd54f; }
-    .meta { color: #a7d8ff; font-size: 0.92rem; }
+    .meta {
+      color: #a7d8ff;
+      font-size: 0.92rem;
+      margin-bottom: 18px;
+    }
+    @media (max-width: 520px) {
+      body { padding: 14px 10px 28px; }
+      .card { padding: 18px 18px 22px; border-radius: 14px; }
+      .lang-btn { padding: 6px 11px; font-size: 0.84rem; }
+      h1 { font-size: 1.42rem; }
+    }
   </style>
+  <noscript>
+    <style>
+      section[data-lang="en"] { display: block; }
+      .lang-bar { display: none; }
+    </style>
+  </noscript>
 </head>
 <body>
   <div class="card">
-    <h1>Quack Drift — Privacy Policy</h1>
-    <p class="meta">Effective Date: November 2026 &bull; Applies to iOS (App Store) &amp; Android (Google Play)</p>
+    <nav class="lang-bar" role="tablist" aria-label="Language selector">
+      <button type="button" class="lang-btn active" data-target="en" role="tab" aria-selected="true">English</button>
+      <button type="button" class="lang-btn" data-target="tr" role="tab" aria-selected="false">Türkçe</button>
+      <button type="button" class="lang-btn" data-target="de" role="tab" aria-selected="false">Deutsch</button>
+      <button type="button" class="lang-btn" data-target="it" role="tab" aria-selected="false">Italiano</button>
+      <button type="button" class="lang-btn" data-target="es" role="tab" aria-selected="false">Español</button>
+      <button type="button" class="lang-btn" data-target="pt" role="tab" aria-selected="false">Português</button>
+    </nav>
 
-    <h2>1. Overview</h2>
-    <p><strong>Quack Drift</strong> is an arcade mobile game. We respect your privacy and do not require you to register an account, enter your name, or share personal contact details to play.</p>
+    <!-- ENGLISH -->
+    <section data-lang="en" class="active" data-title="Quack Drift — Privacy Policy">
+      <h1>Quack Drift — Privacy Policy</h1>
+      <p class="meta">Effective Date: November 2026 &bull; Applies to iOS (App Store) &amp; Android (Google Play)</p>
 
-    <h2>2. Game Progress &amp; Cloud Backup</h2>
-    <p>Your game progress (high scores, unlocked duck skins, upgrades, daily quests, and in-game currencies) is stored locally on your device and backed up using platform-native services: <strong>Apple iCloud Key-Value Store</strong> on iOS and <strong>Google Drive Auto-Backup</strong> on Android. We do not operate external user databases or sell personal data.</p>
+      <h2>1. Overview</h2>
+      <p><strong>Quack Drift</strong> is an arcade mobile game. We respect your privacy and do not require you to register an account, enter your name, or share personal contact details to play.</p>
 
-    <h2>3. Advertising &amp; Mediation Partners</h2>
-    <p>To keep the game free, Quack Drift displays optional rewarded video ads (such as Second Chance revive and 2x Bread bonus) and periodic interstitial ads (which can be permanently disabled via the optional <em>Remove Ads</em> purchase). Ads are served via <strong>Google AdMob</strong> and certified bidding mediation networks including <strong>Unity Ads</strong>, <strong>AppLovin</strong>, and <strong>Meta Audience Network</strong>.</p>
-    <ul>
-      <li>On <strong>iOS 14.5+</strong>, we ask your permission through Apple's <em>App Tracking Transparency (ATT)</em> prompt before using advertising identifiers (IDFA).</li>
-      <li>In the <strong>EEA, UK, and Switzerland</strong>, we present Google's certified <em>User Messaging Platform (UMP / GDPR)</em> consent form so you can manage your privacy preferences at any time from in-game Settings.</li>
-    </ul>
+      <h2>2. Game Progress &amp; Cloud Backup</h2>
+      <p>Your game progress (high scores, unlocked duck skins, upgrades, daily quests, and in-game currencies) is stored locally on your device and backed up using platform-native services: <strong>Apple iCloud Key-Value Store</strong> on iOS and <strong>Google Drive Auto-Backup</strong> on Android. We do not operate external user databases or sell personal data.</p>
 
-    <h2>4. In-App Purchases</h2>
-    <p>All financial transactions (Diamond packs and Remove Ads) are processed securely by <strong>Apple App Store</strong> or <strong>Google Play Billing</strong>. We never receive or store your credit card or payment details.</p>
+      <h2>3. Advertising &amp; Mediation Partners</h2>
+      <p>To keep the game free, Quack Drift displays optional rewarded video ads (such as Second Chance revive and 2x Bread bonus) and periodic interstitial ads (which can be permanently disabled via the optional <em>Remove Ads</em> purchase). Ads are served via <strong>Google AdMob</strong> and certified bidding mediation networks including <strong>Unity Ads</strong>, <strong>AppLovin</strong>, and <strong>Meta Audience Network</strong>.</p>
+      <ul>
+        <li>On <strong>iOS 14.5+</strong>, we ask your permission through Apple's <em>App Tracking Transparency (ATT)</em> prompt before using advertising identifiers (IDFA).</li>
+        <li>In the <strong>EEA, UK, and Switzerland</strong>, we present Google's certified <em>User Messaging Platform (UMP / GDPR)</em> consent form so you can manage your privacy preferences at any time from in-game Settings.</li>
+      </ul>
 
-    <h2>5. Children's Privacy &amp; Your Rights</h2>
-    <p>We do not knowingly collect personal information from children. You may reset advertising identifiers in your device settings, revoke consent via in-game Settings, or delete all local data by uninstalling the app.</p>
+      <h2>4. In-App Purchases</h2>
+      <p>All financial transactions (Diamond packs and Remove Ads) are processed securely by <strong>Apple App Store</strong> or <strong>Google Play Billing</strong>. We never receive or store your credit card or payment details.</p>
 
-    <hr />
+      <h2>5. Children's Privacy &amp; Your Rights</h2>
+      <p>We do not knowingly collect personal information from children. You may reset advertising identifiers in your device settings, revoke consent via in-game Settings, or delete all local data by uninstalling the app.</p>
+    </section>
 
-    <h1>Quack Drift — Gizlilik Politikası (Türkçe)</h1>
-    <p class="meta">Yürürlük Tarihi: Kasım 2026 &bull; iOS (App Store) ve Android (Google Play)</p>
+    <!-- TURKISH -->
+    <section data-lang="tr" data-title="Quack Drift — Gizlilik Politikası">
+      <h1>Quack Drift — Gizlilik Politikası</h1>
+      <p class="meta">Yürürlük Tarihi: Kasım 2026 &bull; iOS (App Store) ve Android (Google Play)</p>
 
-    <h2>1. Genel Bilgi</h2>
-    <p><strong>Quack Drift</strong> oynamak için hesap açmanızı, adınızı, e-posta adresinizi veya telefon numaranızı girmenizi istemez.</p>
+      <h2>1. Genel Bilgi</h2>
+      <p><strong>Quack Drift</strong> oynamak için hesap açmanızı, adınızı, e-posta adresinizi veya telefon numaranızı girmenizi istemez. Gizliliğinize saygı duyuyoruz.</p>
 
-    <h2>2. Oyun İlerlemesi ve Bulut Yedekleme</h2>
-    <p>Rekorlarınız, açılan ördek kostümleriniz, geliştirmeleriniz ve oyun içi bakiyeleriniz cihazınızda yerel olarak saklanır; iOS'ta <strong>Apple iCloud Key-Value Store</strong>, Android'de ise <strong>Google Drive Otomatik Yedekleme</strong> üzerinden kendi bulut hesabınıza yedeklenir. Kişisel verileriniz üçüncü taraflara satılmaz.</p>
+      <h2>2. Oyun İlerlemesi ve Bulut Yedekleme</h2>
+      <p>Rekorlarınız, açılan ördek kostümleriniz, geliştirmeleriniz, günlük görevleriniz ve oyun içi bakiyeleriniz cihazınızda yerel olarak saklanır; iOS'ta <strong>Apple iCloud Key-Value Store</strong>, Android'de ise <strong>Google Drive Otomatik Yedekleme</strong> üzerinden kendi bulut hesabınıza yedeklenir. Harici bir kullanıcı veritabanı işletmiyoruz ve kişisel verilerinizi satmıyoruz.</p>
 
-    <h2>3. Reklamlar ve Açık Artırma (Mediation) Ağları</h2>
-    <p>Oyunun ücretsiz kalabilmesi için isteğe bağlı ödüllü reklamlar (İkinci Şans ve 2x Ekmek) ile belirli aralıklarla geçiş reklamları gösterilir. Reklamlar <strong>Google AdMob</strong> ve sertifikalı ihale ortakları (<strong>Unity Ads, AppLovin, Meta Audience Network</strong>) aracılığıyla sunulur. iOS cihazlarda <em>App Tracking Transparency (ATT)</em> izninize, Avrupa/İngiltere bölgelerinde ise <em>Google UMP (GDPR)</em> rıza tercihlerinize tam uyum sağlanır.</p>
+      <h2>3. Reklamlar ve Açık Artırma (Mediation) Ağları</h2>
+      <p>Oyunun ücretsiz kalabilmesi için isteğe bağlı ödüllü video reklamlar (İkinci Şans dirilme ve 2x Ekmek bonusu) ile belirli aralıklarla geçiş reklamları (isteğe bağlı <em>Reklamları Kaldır</em> satın alımıyla kalıcı olarak kapatılabilir) gösterilir. Reklamlar <strong>Google AdMob</strong> ve sertifikalı ihale ortakları (<strong>Unity Ads</strong>, <strong>AppLovin</strong> ve <strong>Meta Audience Network</strong>) aracılığıyla sunulur.</p>
+      <ul>
+        <li><strong>iOS 14.5+</strong> cihazlarda reklam tanımlayıcıları (IDFA) kullanılmadan önce Apple'ın <em>App Tracking Transparency (ATT)</em> izni istenir.</li>
+        <li><strong>AEA, İngiltere ve İsviçre</strong> bölgelerinde gizlilik tercihlerinizi oyun içi Ayarlar menüsünden dilediğiniz zaman yönetebilmeniz için Google'ın sertifikalı <em>User Messaging Platform (UMP / GDPR)</em> rıza formu sunulur.</li>
+      </ul>
 
-    <h2>4. Uygulama İçi Satın Alımlar</h2>
-    <p>Elmas paketleri ve Reklamları Kaldır satın alımları doğrudan <strong>Apple App Store</strong> ve <strong>Google Play</strong> güvenli ödeme altyapısı tarafından işlenir; kart bilgileriniz tarafımızca görülmez ve saklanmaz.</p>
+      <h2>4. Uygulama İçi Satın Alımlar</h2>
+      <p>Tüm finansal işlemler (Elmas paketleri ve Reklamları Kaldır) doğrudan <strong>Apple App Store</strong> veya <strong>Google Play</strong> güvenli ödeme altyapısı tarafından işlenir. Kredi kartı veya ödeme bilgileriniz tarafımızca görülmez ve saklanmaz.</p>
+
+      <h2>5. Çocukların Gizliliği ve Haklarınız</h2>
+      <p>Çocuklardan bilerek kişisel veri toplamıyoruz. Reklam tanımlayıcılarını cihaz ayarlarından sıfırlayabilir, rıza tercihlerinizi oyun içi Ayarlar'dan geri çekebilir veya uygulamayı kaldırarak tüm yerel verileri silebilirsiniz.</p>
+    </section>
+
+    <!-- GERMAN -->
+    <section data-lang="de" data-title="Quack Drift — Datenschutzerklärung">
+      <h1>Quack Drift — Datenschutzerklärung</h1>
+      <p class="meta">Gültig ab: November 2026 &bull; iOS (App Store) &amp; Android (Google Play)</p>
+
+      <h2>1. Überblick</h2>
+      <p><strong>Quack Drift</strong> ist ein mobiles Arcade-Spiel. Wir respektieren Ihre Privatsphäre und verlangen weder ein Benutzerkonto noch Ihren Namen oder Ihre Kontaktdaten, um zu spielen.</p>
+
+      <h2>2. Spielfortschritt &amp; Cloud-Backup</h2>
+      <p>Ihr Spielfortschritt (Highscores, freigeschaltete Enten-Skins, Upgrades, Tagesquests und Spielwährungen) wird lokal auf Ihrem Gerät gespeichert und über plattformeigene Dienste gesichert: <strong>Apple iCloud Key-Value Store</strong> unter iOS und <strong>Google Drive Auto-Backup</strong> unter Android. Wir betreiben keine externen Benutzerdatenbanken und verkaufen keine personenbezogenen Daten.</p>
+
+      <h2>3. Werbung &amp; Vermittlungspartner</h2>
+      <p>Damit das Spiel kostenlos bleibt, zeigt Quack Drift optionale belohnte Videowerbung (z. B. Zweite Chance und 2x Brot-Bonus) sowie regelmäßige Interstitial-Anzeigen (die über den optionalen Kauf <em>Werbung entfernen</em> dauerhaft deaktiviert werden können). Anzeigen werden über <strong>Google AdMob</strong> und zertifizierte Bidding-Partner wie <strong>Unity Ads</strong>, <strong>AppLovin</strong> und <strong>Meta Audience Network</strong> ausgeliefert.</p>
+      <ul>
+        <li>Unter <strong>iOS 14.5+</strong> bitten wir über Apples <em>App Tracking Transparency (ATT)</em> um Ihre Einwilligung, bevor Werbekennungen (IDFA) verwendet werden.</li>
+        <li>Im <strong>EWR, im Vereinigten Königreich und in der Schweiz</strong> nutzen wir Googles zertifizierte <em>User Messaging Platform (UMP / DSGVO)</em>, damit Sie Ihre Datenschutzeinstellungen jederzeit im Spiel anpassen können.</li>
+      </ul>
+
+      <h2>4. In-App-Käufe</h2>
+      <p>Alle Zahlungsvorgänge (Diamantenpakete und Werbung entfernen) werden sicher über den <strong>Apple App Store</strong> oder <strong>Google Play Billing</strong> abgewickelt. Wir erhalten oder speichern niemals Ihre Kreditkarten- oder Zahlungsdaten.</p>
+
+      <h2>5. Datenschutz für Kinder &amp; Ihre Rechte</h2>
+      <p>Wir erheben wissentlich keine personenbezogenen Daten von Kindern. Sie können Werbekennungen in Ihren Geräteeinstellungen zurücksetzen, Einwilligungen in den Spieleinstellungen widerrufen oder alle lokalen Daten durch Deinstallation der App löschen.</p>
+    </section>
+
+    <!-- ITALIAN -->
+    <section data-lang="it" data-title="Quack Drift — Informativa sulla Privacy">
+      <h1>Quack Drift — Informativa sulla Privacy</h1>
+      <p class="meta">Data di efficacia: Novembre 2026 &bull; iOS (App Store) e Android (Google Play)</p>
+
+      <h2>1. Panoramica</h2>
+      <p><strong>Quack Drift</strong> è un gioco arcade mobile. Rispettiamo la tua privacy e non richiediamo la creazione di un account, né l'inserimento del tuo nome o di recapiti personali per giocare.</p>
+
+      <h2>2. Progressi di Gioco e Backup Cloud</h2>
+      <p>I tuoi progressi (record, skin anatra sbloccate, potenziamenti, missioni giornaliere e valute di gioco) vengono salvati localmente sul dispositivo e sottoposti a backup tramite servizi nativi: <strong>Apple iCloud Key-Value Store</strong> su iOS e <strong>Google Drive Auto-Backup</strong> su Android. Non gestiamo database utenti esterni e non vendiamo dati personali.</p>
+
+      <h2>3. Pubblicità e Partner di Mediazione</h2>
+      <p>Per mantenere il gioco gratuito, Quack Drift mostra annunci video con premio facoltativi (come Seconda Possibilità e bonus Pane 2x) e annunci interstitial periodici (disattivabili definitivamente con l'acquisto opzionale <em>Rimuovi Pubblicità</em>). Gli annunci sono erogati tramite <strong>Google AdMob</strong> e reti di mediazione certificate tra cui <strong>Unity Ads</strong>, <strong>AppLovin</strong> e <strong>Meta Audience Network</strong>.</p>
+      <ul>
+        <li>Su <strong>iOS 14.5+</strong> chiediamo il tuo consenso tramite la finestra <em>App Tracking Transparency (ATT)</em> di Apple prima di utilizzare gli identificatori pubblicitari (IDFA).</li>
+        <li>Nello <strong>SEE, nel Regno Unito e in Svizzera</strong> presentiamo il modulo certificato <em>User Messaging Platform (UMP / GDPR)</em> di Google, così puoi gestire le preferenze sulla privacy in qualsiasi momento dalle Impostazioni del gioco.</li>
+      </ul>
+
+      <h2>4. Acquisti In-App</h2>
+      <p>Tutte le transazioni finanziarie (pacchetti di Diamanti e Rimuovi Pubblicità) sono elaborate in sicurezza da <strong>Apple App Store</strong> o <strong>Google Play Billing</strong>. Non riceviamo né memorizziamo mai i dati della tua carta di credito o di pagamento.</p>
+
+      <h2>5. Privacy dei Minori e Tuoi Diritti</h2>
+      <p>Non raccogliamo consapevolmente dati personali di minori. Puoi reimpostare gli identificatori pubblicitari nelle impostazioni del dispositivo, revocare il consenso dalle Impostazioni del gioco o eliminare tutti i dati locali disinstallando l'app.</p>
+    </section>
+
+    <!-- SPANISH -->
+    <section data-lang="es" data-title="Quack Drift — Política de Privacidad">
+      <h1>Quack Drift — Política de Privacidad</h1>
+      <p class="meta">Fecha de entrada en vigor: Noviembre de 2026 &bull; iOS (App Store) y Android (Google Play)</p>
+
+      <h2>1. Resumen</h2>
+      <p><strong>Quack Drift</strong> es un juego arcade móvil. Respetamos tu privacidad y no te pedimos registrar una cuenta, ingresar tu nombre ni compartir datos de contacto personales para jugar.</p>
+
+      <h2>2. Progreso del Juego y Copia en la Nube</h2>
+      <p>Tu progreso (récords, skins de pato desbloqueados, mejoras, misiones diarias y monedas del juego) se almacena localmente en tu dispositivo y se respalda mediante servicios nativos de cada plataforma: <strong>Apple iCloud Key-Value Store</strong> en iOS y <strong>Google Drive Auto-Backup</strong> en Android. No operamos bases de datos externas de usuarios ni vendemos datos personales.</p>
+
+      <h2>3. Publicidad y Socios de Mediación</h2>
+      <p>Para mantener el juego gratuito, Quack Drift muestra anuncios de video con recompensa opcionales (como Segunda Oportunidad y bono de Pan 2x) y anuncios intersticiales periódicos (que pueden desactivarse de forma permanente con la compra opcional <em>Eliminar Anuncios</em>). Los anuncios se muestran a través de <strong>Google AdMob</strong> y redes certificadas de mediación como <strong>Unity Ads</strong>, <strong>AppLovin</strong> y <strong>Meta Audience Network</strong>.</p>
+      <ul>
+        <li>En <strong>iOS 14.5+</strong> solicitamos tu permiso mediante el aviso de <em>App Tracking Transparency (ATT)</em> de Apple antes de usar identificadores publicitarios (IDFA).</li>
+        <li>En el <strong>EEE, Reino Unido y Suiza</strong> mostramos el formulario certificado <em>User Messaging Platform (UMP / RGPD)</em> de Google para que puedas gestionar tus preferencias de privacidad en cualquier momento desde los Ajustes del juego.</li>
+      </ul>
+
+      <h2>4. Compras Dentro de la Aplicación</h2>
+      <p>Todas las transacciones (paquetes de Diamantes y Eliminar Anuncios) son procesadas de forma segura por <strong>Apple App Store</strong> o <strong>Google Play Billing</strong>. Nunca recibimos ni almacenamos los datos de tu tarjeta ni tu información de pago.</p>
+
+      <h2>5. Privacidad Infantil y Tus Derechos</h2>
+      <p>No recopilamos a sabiendas información personal de menores. Puedes restablecer los identificadores publicitarios en los ajustes de tu dispositivo, revocar tu consentimiento en los Ajustes del juego o eliminar todos los datos locales desinstalando la aplicación.</p>
+    </section>
+
+    <!-- PORTUGUESE -->
+    <section data-lang="pt" data-title="Quack Drift — Política de Privacidade">
+      <h1>Quack Drift — Política de Privacidade</h1>
+      <p class="meta">Data de vigência: Novembro de 2026 &bull; iOS (App Store) e Android (Google Play)</p>
+
+      <h2>1. Visão Geral</h2>
+      <p><strong>Quack Drift</strong> é um jogo arcade para celular. Respeitamos a sua privacidade e não exigimos cadastro de conta, nome ou dados de contato pessoais para jogar.</p>
+
+      <h2>2. Progresso do Jogo e Backup na Nuvem</h2>
+      <p>Seu progresso (recordes, skins de pato desbloqueadas, melhorias, missões diárias e moedas do jogo) é salvo localmente no dispositivo e sincronizado por serviços nativos da plataforma: <strong>Apple iCloud Key-Value Store</strong> no iOS e <strong>Google Drive Auto-Backup</strong> no Android. Não mantemos bancos de dados externos de usuários nem vendemos dados pessoais.</p>
+
+      <h2>3. Publicidade e Parceiros de Mediação</h2>
+      <p>Para manter o jogo gratuito, o Quack Drift exibe anúncios em vídeo premiados opcionais (como Segunda Chance e bônus de Pão 2x) e anúncios intersticiais periódicos (que podem ser desativados permanentemente com a compra opcional <em>Remover Anúncios</em>). Os anúncios são exibidos via <strong>Google AdMob</strong> e redes certificadas de mediação, incluindo <strong>Unity Ads</strong>, <strong>AppLovin</strong> e <strong>Meta Audience Network</strong>.</p>
+      <ul>
+        <li>No <strong>iOS 14.5+</strong>, solicitamos sua permissão por meio do aviso <em>App Tracking Transparency (ATT)</em> da Apple antes de usar identificadores de publicidade (IDFA).</li>
+        <li>No <strong>EEE, Reino Unido e Suíça</strong>, apresentamos o formulário certificado <em>User Messaging Platform (UMP / GDPR)</em> do Google para que você gerencie suas preferências de privacidade a qualquer momento nas Configurações do jogo.</li>
+      </ul>
+
+      <h2>4. Compras no Aplicativo</h2>
+      <p>Todas as transações financeiras (pacotes de Diamantes e Remover Anúncios) são processadas com segurança pela <strong>Apple App Store</strong> ou <strong>Google Play Billing</strong>. Nunca recebemos ou armazenamos dados do seu cartão ou informações de pagamento.</p>
+
+      <h2>5. Privacidade de Crianças e Seus Direitos</h2>
+      <p>Não coletamos intencionalmente informações pessoais de crianças. Você pode redefinir os identificadores de publicidade nas configurações do dispositivo, revogar o consentimento nas Configurações do jogo ou excluir todos os dados locais desinstalando o aplicativo.</p>
+    </section>
   </div>
+
+  <script>
+    (function () {
+      var supported = ["en", "tr", "de", "it", "es", "pt"];
+      var buttons = document.querySelectorAll(".lang-btn");
+      var sections = document.querySelectorAll("section[data-lang]");
+
+      function normalizeLang(code) {
+        if (!code) return null;
+        var base = String(code).toLowerCase().split(/[-_]/)[0];
+        return supported.indexOf(base) !== -1 ? base : null;
+      }
+
+      function setLanguage(lang, updateUrl) {
+        var chosen = normalizeLang(lang) || "en";
+        document.documentElement.lang = chosen;
+
+        for (var i = 0; i < buttons.length; i++) {
+          var isBtnActive = buttons[i].getAttribute("data-target") === chosen;
+          buttons[i].classList.toggle("active", isBtnActive);
+          buttons[i].setAttribute("aria-selected", isBtnActive ? "true" : "false");
+        }
+
+        for (var j = 0; j < sections.length; j++) {
+          var isSecActive = sections[j].getAttribute("data-lang") === chosen;
+          sections[j].classList.toggle("active", isSecActive);
+          if (isSecActive) {
+            var newTitle = sections[j].getAttribute("data-title");
+            if (newTitle) document.title = newTitle;
+          }
+        }
+
+        try {
+          localStorage.setItem("quack_privacy_lang", chosen);
+        } catch (e) {}
+
+        if (updateUrl) {
+          try {
+            var url = new URL(window.location.href);
+            url.searchParams.set("lang", chosen);
+            window.history.replaceState({}, "", url.toString());
+          } catch (e) {}
+        }
+      }
+
+      for (var k = 0; k < buttons.length; k++) {
+        buttons[k].addEventListener("click", function () {
+          setLanguage(this.getAttribute("data-target"), true);
+        });
+      }
+
+      var initial = null;
+      try {
+        var params = new URLSearchParams(window.location.search);
+        initial = normalizeLang(params.get("lang"));
+      } catch (e) {}
+
+      if (!initial) {
+        try {
+          initial = normalizeLang(localStorage.getItem("quack_privacy_lang"));
+        } catch (e) {}
+      }
+
+      if (!initial) {
+        initial = normalizeLang(navigator.language || (navigator.languages && navigator.languages[0]));
+      }
+
+      setLanguage(initial || "en", false);
+    })();
+  </script>
 </body>
 </html>
